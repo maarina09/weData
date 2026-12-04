@@ -8,4 +8,29 @@ body {
   height: auto;
   display: flex;
   align-items: end;
+  margin-left: 24px;
 }
+
+.navHeader{
+  display: flex;
+  justify-content:space-between;
+}
+
+.mySelf{
+  margin-right: 24px;
+  width: 150px;
+  height: 32px;
+  margin-top: 18px;
+  border-radius: 8px;
+  border: solid 1px black;
+}
+
+.allusers{
+    margin-right: 24px;
+  width: 150px;
+  height: 32px;
+  margin-top: 18px;
+  border-radius: 8px;
+  border: solid 1px black;
+}
+
