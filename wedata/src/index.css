@@ -1,4 +1,21 @@
-/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap');
+
+/* Cores tiradas da logo do weData: ciano -> azul -> violeta */
+:root {
+  --bg: #0b1030;
+  --surface: #121842;
+  --text: #f1f3ff;
+  --text-muted: #a9b0d6;
+  --line: rgba(255, 255, 255, 0.1);
+
+  --cyan: #19e3f5;
+  --blue: #2b6bff;
+  --violet: #8a3ffc;
+  --brand: linear-gradient(135deg, var(--cyan), var(--blue) 50%, var(--violet));
+
+  --header-h: 80px;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -13,6 +30,23 @@ body,
 }
 
 body {
-  display: grid;
-  place-items: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
 }

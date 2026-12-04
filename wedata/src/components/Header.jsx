@@ -8,8 +8,8 @@ function Header() {
     <div className='navHeader'>
         <img className='logo' src={imgs} alt="Logo weData" />
         <div className='div-botao'> 
-        <button className='mySelf' onClick={''}>Meu perfil</button>
-        <button className='allusers' onClick={''}>Outros perfis</button>
+        <button className='mySelf'>Meu perfil</button>
+        <button className='allusers'>Outros perfis</button>
         </div>
     </div>
   )
